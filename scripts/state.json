@@ -10,15 +10,15 @@
    "description": "YouTube app for webOS without ads",
    "language": "JavaScript",
    "merged_prs": 0,
-   "stars": 1618
+   "stars": 1619
   }
  },
  "fetched": {
-  "calendar": "2026-11-30",
-  "contrib:OpenKrisp/OpenKrisp": "2026-11-30",
-  "contrib:webosbrew/youtube-webos": "2026-11-30",
-  "project:capx": "2026-11-30",
-  "user": "2026-11-30"
+  "calendar": "2026-12-01",
+  "contrib:OpenKrisp/OpenKrisp": "2026-12-01",
+  "contrib:webosbrew/youtube-webos": "2026-12-01",
+  "project:capx": "2026-12-01",
+  "user": "2026-12-01"
  },
  "last_year": {
   "days": {
@@ -387,20 +387,21 @@
    "2026-11-27": 1,
    "2026-11-28": 0,
    "2026-11-29": 0,
-   "2026-11-30": 0
+   "2026-11-30": 0,
+   "2026-12-01": 3
   },
-  "total": 23
+  "total": 26
  },
  "projects": {
   "capx": {
-   "npm_downloads": 21,
+   "npm_downloads": 23,
    "npm_version": "0.1.0",
    "stars": 1
   }
  },
  "user": {
   "created": "2021-03-28",
-  "public_repos": 9,
+  "public_repos": 10,
   "stars": 2
  },
  "years": {
@@ -455,9 +456,10 @@
     "2026-10-12": 1,
     "2026-11-25": 2,
     "2026-11-26": 2,
-    "2026-11-27": 1
+    "2026-11-27": 1,
+    "2026-12-01": 3
    },
-   "total": 23
+   "total": 26
   }
  }
 }
