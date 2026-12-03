@@ -54,7 +54,8 @@
     "line": "fixing bugs users reported that upstream hadn't fixed yet",
     "repos": [
       {"repo": "webosbrew/youtube-webos"},
-      {"repo": "OpenKrisp/OpenKrisp"}
+      {"repo": "OpenKrisp/OpenKrisp"},
+      {"repo": "laravel/rust"}
     ]
   },
 
