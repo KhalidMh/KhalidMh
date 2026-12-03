@@ -25,4 +25,8 @@
 <a href="https://github.com/KhalidMh/capx"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/project-capx-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/project-capx-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/project-capx-dark.svg"><img src="assets/project-capx-light.svg" width="100%" alt="capx: A Laravel-style CLI installer for SAP CAP projects. v0.1.0 on npm; 22 downloads / month; 1 star."></picture></a>
 </p>
 
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/label-oss-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/label-oss-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/label-oss-dark.svg"><img src="assets/label-oss-light.svg" width="100%" alt="open source I contribute to"></picture>
+
+<a href="https://github.com/pulls?q=is%3Apr%20is%3Amerged%20author%3AKhalidMh%20repo%3Alaravel/rust"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/contributions-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/contributions-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg"><img src="assets/contributions-light.svg" width="100%" alt="Open source, fixing bugs users reported that upstream hadn&#x27;t fixed yet: 1 merged PR to laravel/rust."></picture></a>
+
 <p align="center"><sub>Cards redrawn every night by a GitHub Action from public GitHub and npm data.</sub></p>
