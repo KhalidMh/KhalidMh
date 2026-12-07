@@ -10,22 +10,22 @@
    "description": "Laravel Rust is a full-stack web framework for ambitious applications.",
    "language": "TypeScript",
    "merged_prs": 1,
-   "stars": 2652
+   "stars": 2774
   },
   "webosbrew/youtube-webos": {
    "description": "YouTube app for webOS without ads",
    "language": "JavaScript",
    "merged_prs": 0,
-   "stars": 1626
+   "stars": 1627
   }
  },
  "fetched": {
-  "calendar": "2026-12-06",
-  "contrib:OpenKrisp/OpenKrisp": "2026-12-06",
-  "contrib:laravel/rust": "2026-12-06",
-  "contrib:webosbrew/youtube-webos": "2026-12-06",
-  "project:capx": "2026-12-06",
-  "user": "2026-12-06"
+  "calendar": "2026-12-07",
+  "contrib:OpenKrisp/OpenKrisp": "2026-12-07",
+  "contrib:laravel/rust": "2026-12-07",
+  "contrib:webosbrew/youtube-webos": "2026-12-07",
+  "project:capx": "2026-12-07",
+  "user": "2026-12-07"
  },
  "last_year": {
   "days": {
@@ -393,7 +393,8 @@
    "2026-12-03": 0,
    "2026-12-04": 0,
    "2026-12-05": 0,
-   "2026-12-06": 0
+   "2026-12-06": 0,
+   "2026-12-07": 0
   },
   "total": 26
  },
