@@ -5,24 +5,24 @@
 <a href="mailto:khalid.marhoum97@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-email-dark.svg"><img src="assets/badge-email-light.svg" height="44" alt="Email"></picture></a>
 </p>
 
-<a href="https://github.com/KhalidMh?tab=repositories"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/stats-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/stats-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="On GitHub: 26 contributions in the last 12 months, 0-day current streak, longest streak 3 days, 84 contributions since 2021, 10 public repos, 2 stars earned."></picture></a>
+<a href="https://github.com/KhalidMh?tab=repositories"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/stats-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/stats-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="On GitHub: 27 contributions in the last 12 months, 1-day current streak, longest streak 3 days, 85 contributions since 2021, 11 public repos, 2 stars earned."></picture></a>
 
-<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-6m-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-6m-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-6m-dark.svg"><img src="assets/graph-6m-light.svg" width="100%" alt="13 contributions in the last 6 months"></picture>
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-6m-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-6m-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-6m-dark.svg"><img src="assets/graph-6m-light.svg" width="100%" alt="14 contributions in the last 6 months"></picture>
 
-<details><summary>26 contributions in the last 12 months</summary>
+<details><summary>27 contributions in the last 12 months</summary>
 
-<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-12m-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-12m-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-12m-dark.svg"><img src="assets/graph-12m-light.svg" width="100%" alt="26 contributions in the last 12 months"></picture>
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/graph-12m-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/graph-12m-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/graph-12m-dark.svg"><img src="assets/graph-12m-light.svg" width="100%" alt="27 contributions in the last 12 months"></picture>
 
 </details>
 
-<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/line-30d-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/line-30d-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/line-30d-dark.svg"><img src="assets/line-30d-light.svg" width="100%" alt="8 contributions in the last 30 days"></picture>
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/line-30d-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/line-30d-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/line-30d-dark.svg"><img src="assets/line-30d-light.svg" width="100%" alt="9 contributions in the last 30 days"></picture>
 
 <picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/whoami-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/whoami-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/whoami-dark.svg"><img src="assets/whoami-light.svg" width="100%" alt="whoami: khalid, Node.js / SAP CAP developer, Casablanca; building internal apps on SAP CAP and SAP BTP; writing capx, a Laravel-style project installer for SAP CAP; PHP, Laravel, Vue.js, Symfony, Magento, multi-tenant SaaS; en, fr, ar."></picture>
 
 <picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/label-ship-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/label-ship-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/label-ship-dark.svg"><img src="assets/label-ship-light.svg" width="100%" alt="what I ship"></picture>
 
 <p align="center">
-<a href="https://github.com/KhalidMh/capx"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/project-capx-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/project-capx-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/project-capx-dark.svg"><img src="assets/project-capx-light.svg" width="100%" alt="capx: A Laravel-style CLI installer for SAP CAP projects. v0.1.0 on npm; 26 downloads / month; 1 star."></picture></a>
+<a href="https://github.com/KhalidMh/capx"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/project-capx-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/project-capx-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/project-capx-dark.svg"><img src="assets/project-capx-light.svg" width="100%" alt="capx: A Laravel-style CLI installer for SAP CAP projects. v0.1.0 on npm; 28 downloads / month; 1 star."></picture></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/label-oss-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/label-oss-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/label-oss-dark.svg"><img src="assets/label-oss-light.svg" width="100%" alt="open source I contribute to"></picture>

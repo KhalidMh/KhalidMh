@@ -10,22 +10,22 @@
    "description": "Laravel Rust is a full-stack web framework for ambitious applications.",
    "language": "TypeScript",
    "merged_prs": 1,
-   "stars": 2774
+   "stars": 2908
   },
   "webosbrew/youtube-webos": {
    "description": "YouTube app for webOS without ads",
    "language": "JavaScript",
    "merged_prs": 0,
-   "stars": 1627
+   "stars": 1631
   }
  },
  "fetched": {
-  "calendar": "2026-12-07",
-  "contrib:OpenKrisp/OpenKrisp": "2026-12-07",
-  "contrib:laravel/rust": "2026-12-07",
-  "contrib:webosbrew/youtube-webos": "2026-12-07",
-  "project:capx": "2026-12-07",
-  "user": "2026-12-07"
+  "calendar": "2026-12-08",
+  "contrib:OpenKrisp/OpenKrisp": "2026-12-08",
+  "contrib:laravel/rust": "2026-12-08",
+  "contrib:webosbrew/youtube-webos": "2026-12-08",
+  "project:capx": "2026-12-08",
+  "user": "2026-12-08"
  },
  "last_year": {
   "days": {
@@ -394,20 +394,21 @@
    "2026-12-04": 0,
    "2026-12-05": 0,
    "2026-12-06": 0,
-   "2026-12-07": 0
+   "2026-12-07": 1,
+   "2026-12-08": 0
   },
-  "total": 26
+  "total": 27
  },
  "projects": {
   "capx": {
-   "npm_downloads": 26,
+   "npm_downloads": 28,
    "npm_version": "0.1.0",
    "stars": 1
   }
  },
  "user": {
   "created": "2021-03-28",
-  "public_repos": 10,
+  "public_repos": 11,
   "stars": 2
  },
  "years": {
@@ -463,9 +464,10 @@
     "2026-11-25": 2,
     "2026-11-26": 2,
     "2026-11-27": 1,
-    "2026-12-01": 3
+    "2026-12-01": 3,
+    "2026-12-07": 1
    },
-   "total": 26
+   "total": 27
   }
  }
 }
