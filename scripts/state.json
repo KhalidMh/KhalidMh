@@ -10,32 +10,25 @@
    "description": "Laravel Rust is a full-stack web framework for ambitious applications.",
    "language": "TypeScript",
    "merged_prs": 1,
-   "stars": 3289
+   "stars": 3368
   },
   "webosbrew/youtube-webos": {
    "description": "YouTube app for webOS without ads",
    "language": "JavaScript",
    "merged_prs": 0,
-   "stars": 1639
+   "stars": 1641
   }
  },
  "fetched": {
-  "calendar": "2026-12-12",
-  "contrib:OpenKrisp/OpenKrisp": "2026-12-12",
-  "contrib:laravel/rust": "2026-12-12",
-  "contrib:webosbrew/youtube-webos": "2026-12-12",
-  "project:capx": "2026-12-12",
-  "user": "2026-12-12"
+  "calendar": "2026-12-13",
+  "contrib:OpenKrisp/OpenKrisp": "2026-12-13",
+  "contrib:laravel/rust": "2026-12-13",
+  "contrib:webosbrew/youtube-webos": "2026-12-13",
+  "project:capx": "2026-12-13",
+  "user": "2026-12-13"
  },
  "last_year": {
   "days": {
-   "2025-12-07": 0,
-   "2025-12-08": 0,
-   "2025-12-09": 0,
-   "2025-12-10": 0,
-   "2025-12-11": 0,
-   "2025-12-12": 0,
-   "2025-12-13": 0,
    "2025-12-14": 0,
    "2025-12-15": 0,
    "2025-12-16": 0,
@@ -399,13 +392,14 @@
    "2026-12-09": 0,
    "2026-12-10": 0,
    "2026-12-11": 0,
-   "2026-12-12": 0
+   "2026-12-12": 0,
+   "2026-12-13": 0
   },
   "total": 27
  },
  "projects": {
   "capx": {
-   "npm_downloads": 33,
+   "npm_downloads": 34,
    "npm_version": "0.1.0",
    "stars": 1
   }
